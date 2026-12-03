@@ -1,5 +1,4 @@
 function fmin = BEPSO(fhd, fId, n, d, range)
-%BEPSO Minimise a bounded objective using biased eavesdropping PSO.
 %   fmin = BEPSO(fhd, fId, n, d, [LB UB]) returns the best cost found.
 %   The objective receives d-by-n positions and a function identifier,
 %   and returns one cost per particle as a row or column vector.
